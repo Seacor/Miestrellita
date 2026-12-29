@@ -13,7 +13,8 @@ body {
     justify-content: center;
     align-items: center;
 
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     font-family: 'Courier New', monospace;
 }
 
@@ -24,7 +25,6 @@ body {
     text-align: center;
 }
 
-/* Mensaje */
 
 #message {
     font-family: 'Courier New', monospace;
@@ -42,7 +42,6 @@ body {
     overflow-wrap: break-word;
 }
 
-/* Botón de música */
 
 #musicButton {
     display: none;
@@ -67,7 +66,7 @@ body {
     color: white;
 }
 
-/* Adaptación para celulares */
+
 
 @media (max-width: 500px) {
     .container {
