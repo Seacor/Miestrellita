@@ -20,5 +20,5 @@ dialog.addEventListener("click", (event) => {
 });
 
 backBtn.addEventListener("click", () => {
-    window.location.href = "../menu.html";
+    window.location.href = "../index.html";
 });

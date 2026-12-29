@@ -56,21 +56,21 @@ function loadSong(index) {
   isPlaying = false;
 }
 
-/* PLAY */
+
 function playSong() {
   audio.play();
   playBtn.textContent = "❚❚";
   isPlaying = true;
 }
 
-/* PAUSE */
+
 function pauseSong() {
   audio.pause();
   playBtn.textContent = "▶";
   isPlaying = false;
 }
 
-/* TOGGLE */
+
 function togglePlay() {
   if (!audio.src) loadSong(current);
 
@@ -88,21 +88,21 @@ function nextSong() {
   playSong();
 }
 
-/* PREV */
+
 function prevSong() {
   current = (current - 1 + songs.length) % songs.length;
   loadSong(current);
   playSong();
 }
 
-/* PROGRESS BAR */
+
 audio.addEventListener("timeupdate", () => {
   if (!audio.duration) return;
   const percent = (audio.currentTime / audio.duration) * 100;
   progressBar.style.width = percent + "%";
 });
 
-/* CLICK SEEK */
+
 document.querySelector(".progress-container").addEventListener("click", (e) => {
   const width = e.currentTarget.clientWidth;
   const clickX = e.offsetX;
@@ -128,7 +128,7 @@ audio.addEventListener("timeupdate", () => {
 });
 currentTimeEl.textContent = "0:00";
 durationEl.textContent = "0:00";
-/* INIT */
+
 loadSong(current);
 renderList();
 
@@ -150,5 +150,5 @@ function renderList() {
 }
 backBtn.addEventListener("click", () => {
 
-    window.location.href = "../menu.html"
+    window.location.href = "../index.html"
 });

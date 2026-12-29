@@ -9,13 +9,17 @@ aunque para mí se siente como si llevaramos más tiempo jsjs.
 Te quiero con todo mi corazón,
 eres alguien demasiado especial para mí.
 
-Espero que seamos muy felices juntos mi vida,
+Espero que sigamos siendo muy felices juntos mi vida,
 que podamos entendernos y crecer juntos.
 Eres alguien que me hace sonreir y alborotas a mi pequeño corazón 
 que solo esta lleno de amor hacia a ti, sigo sin entender como pasaron
 las cosas tan rápido pero me alegro de todo lo que ha sucedido y 
-anhelo con todo mi corazón que sea el incio de muchos más
-meses juntos♡
+anhelo con todo mi corazón seguir viendo nuestra historia mi amor
+y feliz por el incio de muchos más meses juntos
+Con cariño y muchisimo amor tu novia♡
+Pd. Espero que te guste mi vida linda y que sepas que pense en ti todo el tiempo en que la hice 
+y que sigo pensando en ti corazón,gracias por ser parte de mi vida y permitirme ser parte de la tuya
+te mando un abrazo y un beso,aunque quisiera dartelos :(,
 `;
 
 
