@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pequeñas cartas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cartas.css">
+</head>
+<body>
+  <button id="backBtn" class="back-btn">← Menú</button>
+
+  <main class="page">
+    <header class="heading">
+      <span class="eyebrow">A little piece of my mind</span>
+      <h1>Pequeños mensajes para mi amor</h1>
+      <p>Quizá no sean las grandes cartas que deseabas recibir, mi amor, pero siguen siendo pequeños pedacitos de lo que pienso de ti. ♡</p>
+    </header>
+
+    <section class="letters" aria-label="Colección de cartas">
+      <button class="letter-card" data-message="Me encanta tu voz. Ni siquiera sé por dónde empezar para explicar cuánto me gusta escucharla. Tan solo pensar en escuchar tu voz, en escuchar tu risa, me hace sentir tan feliz. ¿Sabes? En este momento estoy sonriendo simplemente por pensar en ti." data-title="01">
+        <span class="card-star">✦</span>
+        <span class="card-number">01</span>
+        <span class="card-label">Your Voice</span>
+        <span class="card-hint"> Open </span>
+      </button>
+
+      <button class="letter-card" data-message="Me encanta estar contigo. Hay algo en abrazarte que me transmite tanta paz, mi vida linda. Es mi cosa favorita en el mundo." data-title="02">
+        <span class="card-star">☾</span>
+        <span class="card-number">02</span>
+        <span class="card-label">Hug You</span>
+        <span class="card-hint">Open</span>
+      </button>
+
+      <button class="letter-card" data-message="Tengo que confesarte algo... Me encanta cuando levantas ambas cejas. Ese pequeño gesto me derrite, mi amor. Definitivamente soy una víctima de ello. " data-title="03">
+        <span class="card-star">☀</span>
+        <span class="card-number">03</span>
+        <span class="card-label"> Confess </span>
+        <span class="card-hint"> Open</span>
+      </button>
+
+      <button class="letter-card" data-message="Cada vez que veo algún zorrito me acuerdo de ti y de lo mucho que te gustan. Si te soy sincera, antes nunca les prestaba tanta atención, pero ahora me hace feliz verlos porque inevitablemente pienso en ti.
+
+Y sabes, es algo curioso cómo, sin darme cuenta, hiciste que empezara a notar cosas que antes pasaban totalmente desapercibidas por mí. Ahora los zorritos tienen un significado especial, porque me recuerdan a ti." data-title="04">
+        <span class="card-star">🟊</span>
+        <span class="card-number">04</span>
+        <span class="card-label">Fox</span>
+        <span class="card-hint">Open</span>
+      </button>
+
+       <button class="letter-card" data-message="Amor, te diré que Double Take me recuerda demasiado a ti. Fue la canción que asocié contigo cuando empezamos a salir, y creo que desde entonces se quedó con un significado muy especial para mí.Se que mencione que hay algunas partes que no,pero mi mente ya la asocio completamnete a ti mi vida,y talvez no es la canción completa quitando esas partes pero si me recuerda a ti,porque no veo a nadie mas que a ti
+
+El pedacito de la letra que se quedo conmigo:
+
+Constellations of stars,
+Murals on city walls,
+I don't see nobody but you.
+
+Y efectivamente, no veo a nadie más que a ti." data-title="05">
+        <span class="card-star">☀</span>
+        <span class="card-number">05</span>
+        <span class="card-label"> Double Take</span>
+        <span class="card-hint"> Open</span>
+      </button>
+
+            <button class="letter-card" data-message="Amor,sabes algo. El lunar que tienes debajo de tu ojito izquierdo. No sé cómo explicarlo, pero me encanta. Es uno de esos pequeños detalles tuyos que me parecen adorables." data-title="03">
+        <span class="card-star">☀</span>
+        <span class="card-number">06</span>
+        <span class="card-label"> Mole </span>
+        <span class="card-hint"> Open</span>
+      </button>
+    </section>
+
+    <footer> Made with a lot of love <span>♡</span></footer>
+  </main>
+
+  <dialog id="letterDialog" class="letter-dialog">
+    <button class="close-btn" id="closeDialog" aria-label="Cerrar">×</button>
+    <span class="dialog-decoration">✧</span>
+    <p class="dialog-kicker"></p>
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogMessage" class="dialog-message"></p>
+    <span class="dialog-heart">♡</span>
+  </dialog>
+
+  <script src="cartas.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050005;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+    font-family: 'Courier New', monospace;
+}
+
+.container {
+    width: 95%;
+    max-width: 800px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Mensaje */
+
+#message {
+    font-family: 'Courier New', monospace;
+    font-size: clamp(12px, 2vw, 17px);
+    line-height: 1.8;
+
+    color: #ff4fc8;
+
+    text-shadow:
+        0 0 5px #ff4fc8,
+        0 0 12px #ff1493,
+        0 0 25px #ff1493;
+
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+/* Botón de música */
+
+#musicButton {
+    display: none;
+    margin: 30px auto 0;
+    padding: 12px 22px;
+
+    background: transparent;
+    border: 1px solid #ff4fc8;
+    border-radius: 20px;
+
+    color: #ff4fc8;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 10px #ff1493;
+}
+
+#musicButton:hover {
+    background: #ff1493;
+    color: white;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 500px) {
+    .container {
+        padding: 15px;
+    }
+
+    #message {
+        font-size: 12px;
+    }
+}
+

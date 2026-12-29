@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --night: #0404ff;
+  --night-soft: rgba(0, 0, 0, 0.94);
+  --gold: #ff25b3;
+  --cream: #f5efdc;
+  --muted: #c5bfd0;
+  --blue: #8da9d8;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 70px 24px 35px;
+  color: #fff;
+  font-family: "Quicksand", sans-serif;
+  letter-spacing: 1px;
+  background: url("cartasbg.jpg") center / cover fixed no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 9, 25, .24);
+  pointer-events: none;
+}
+
+.page {
+  position: relative;
+  width: min(920px, 100%);
+  padding: 38px clamp(18px, 5vw, 54px) 25px;
+  background: var(--night-soft);
+  border: 3px solid var(--gold);
+  box-shadow: 0 0 22px rgba(218, 200, 110, .32);
+  text-align: center;
+}
+
+.heading {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 12px 0 8px;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.letters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.letter-card {
+  min-height: 170px;
+  padding: 18px 12px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  color: var(--cream);
+  font: inherit;
+  background: linear-gradient(145deg, rgba(83, 48, 76, 0.96), rgba(48, 26, 47, 0.98));
+  border: 1px solid rgba(218, 200, 110, .65);
+  cursor: pointer;
+  transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
+}
+
+.letter-card::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(245, 239, 220, .13);
+  pointer-events: none;
+}
+
+.letter-card:hover {
+  transform: translateY(-6px);
+  background: linear-gradient(145deg, #3a4267, #24243c);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .28), 0 0 12px rgba(218, 200, 110, .18);
+}
+
+.card-star {
+  color: var(--gold);
+  font-size: 23px;
+}
+
+.card-number {
+  color: #9da9cc;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.card-label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card-hint {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+footer {
+  margin-top: 28px;
+  color: #aaa6ba;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+.back-btn {
+  position: fixed;
+  z-index: 2;
+  top: 20px;
+  left: 20px;
+  padding: 10px 17px;
+  color: white;
+  background: rgba(27, 27, 46, .9);
+  border: 1px solid var(--gold);
+  border-radius: 9px;
+  font: inherit;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.back-btn:hover {
+  color: var(--night);
+  background: var(--gold);
+  transform: translateY(-2px);
+}
+
+.letter-dialog {
+  width: min(390px, calc(100% - 36px));
+  padding: 38px 30px 28px;
+  color: var(--cream);
+  text-align: center;
+  background: #202039;
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 35px rgba(0, 0, 0, .55), 0 0 15px rgba(218, 200, 110, .2);
+}
+
+.letter-dialog::backdrop {
+  background: rgba(5, 7, 20, .72);
+  backdrop-filter: blur(4px);
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 13px;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.dialog-decoration,
+.dialog-heart {
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.dialog-kicker {
+  margin: 12px 0 8px;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.letter-dialog h2 {
+  margin: 0 0 18px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.dialog-message {
+  margin: 0 auto 22px;
+  max-width: 290px;
+  color: #e3deea;
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: .5px;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 85px 16px 25px;
+    align-items: flex-start;
+  }
+
+  .page {
+    padding: 30px 16px 22px;
+  }
+
+  .letters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 50px;
+  }
+
+  .letter-card {
+    min-height: 150px;
+  }
+}
+
+@media (max-width: 390px) {
+  .letters {
+    grid-template-columns: 1fr;
+  }
+
+  .letter-card {
+    min-height: 130px;
+  }
+}
