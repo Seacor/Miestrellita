@@ -2,13 +2,11 @@
 
 const finalMessage = `
 Para ti, mi estrellita ♡
-Feliz dos meses corazón,
-aunque para mí se siente como si llevaramos más tiempo jsjs.
-Te quiero con todo mi corazón,
-eres alguien demasiado especial para mí.
+Feliz dos meses corazón,aunque para mí se siente como si llevaramos más tiempo jsjs.
+Te quiero con todo mi corazón,eres alguien demasiado especial para mí.
 Espero que sigamos siendo muy felices juntos mi vida,
 que podamos entendernos y crecer juntos.
-Eres alguien que me hace sonreir y alborotas a mi pequeño corazón 
+Me haces sonreir y alborotas a mi pequeño corazón 
 que solo esta lleno de amor hacia a ti, sigo sin entender como pasaron
 las cosas tan rápido pero me alegro de todo lo que ha sucedido y 
 anhelo con todo mi corazón seguir viendo nuestra historia mi amor
